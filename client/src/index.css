@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+*{
+     font-family: "Outfit", sans-serif;
+}
+
+@layer base {
+ button{
+     @apply cursor-pointer;
+ }
+ input:not([type="checkbox"]){
+     @apply outline-none border border-slate-300 rounded-lg px-3 py-2 
+     focus:border-red-400 focus:ring-1 focus:ring-red-400 transition-all 
+     duration-300 bg-white;
+ }
+}
